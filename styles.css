@@ -666,8 +666,8 @@ a {
   gap: 10px;
   padding: 0 19px;
   border-radius: 999px;
-  background: var(--green);
-  box-shadow: 0 8px 22px rgba(23, 77, 54, 0.24);
+  background: #25d366;
+  box-shadow: 0 8px 22px rgba(37, 211, 102, 0.28);
   color: #fff;
   font-size: 13px;
   font-weight: 700;
@@ -676,7 +676,7 @@ a {
 
 .whatsapp-button:hover {
   transform: translateY(-2px);
-  background: var(--ink);
+  background: #20bd5a;
 }
 
 .whatsapp-button:focus-visible {
@@ -685,13 +685,14 @@ a {
 }
 
 .whatsapp-button svg {
-  width: 22px;
-  height: 22px;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
-  stroke-width: 1.7;
+  stroke-width: 1.9;
 }
 
 .visually-hidden {
