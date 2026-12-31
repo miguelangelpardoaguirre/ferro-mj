@@ -64,11 +64,8 @@ a {
   height: 40px;
   place-items: center;
   border-radius: 50%;
-  background: var(--green);
-  font-family: var(--font-display);
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: -1px;
+  object-fit: contain;
+  background: transparent;
 }
 
 .brand-name {
