@@ -107,7 +107,8 @@
             .toUpperCase(),
         );
         const category = escapeHtml(categoryNames[product.category] || "Varios");
-        const adjustedPrice = Math.round(product.price * 1.25);
+        const priceMultiplier = product.price > 270000 ? 1.2 : 1.25;
+        const adjustedPrice = Math.round(product.price * priceMultiplier);
 
         return `${sectionHeading}
           <article class="product-card">
