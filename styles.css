@@ -685,14 +685,9 @@ a {
 }
 
 .whatsapp-button svg {
-  flex: 0 0 24px;
-  width: 24px;
-  height: 24px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.9;
+  flex: 0 0 26px;
+  width: 26px;
+  height: 26px;
 }
 
 .visually-hidden {
