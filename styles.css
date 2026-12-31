@@ -1,11 +1,11 @@
 :root {
   color-scheme: light;
   --paper: #f4f3ef;
-  --ink: #19211d;
+  --ink: #202020;
   --muted: #717771;
   --line: #deded6;
-  --green: #d4f36a;
-  --green-dark: #a6ca3d;
+  --green: #174D36;
+  --green-dark: #174D36;
   --orange: #f27848;
   --white: #fffefa;
   --font-body: "Segoe UI", Arial, sans-serif;
@@ -76,7 +76,7 @@ a {
 }
 
 .brand-name strong {
-  color: #788e32;
+  color: var(--green);
 }
 
 .header-link {
@@ -86,7 +86,7 @@ a {
 
 .header-link span {
   margin-left: 6px;
-  color: #788e32;
+  color: var(--green);
 }
 
 .hero {
@@ -105,11 +105,19 @@ a {
   max-width: 670px;
 }
 
+.hero .eyebrow {
+  color: #dfe7e2;
+}
+
+.hero h1 {
+  color: #fffefa;
+}
+
 .eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #4d5a37;
+  color: var(--green);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.6px;
@@ -133,13 +141,13 @@ a {
 }
 
 .hero h1 span {
-  color: #5d6d35;
+  color: var(--ink);
 }
 
 .hero-copy > p {
   max-width: 390px;
   margin: 20px 0 27px;
-  color: #3f4c31;
+  color: #dfe7e2;
   font-size: 15px;
   line-height: 1.7;
 }
@@ -160,11 +168,11 @@ a {
 
 .hero-button:hover {
   transform: translateY(-2px);
-  background: #303a33;
+  background: #333333;
 }
 
 .hero-button span {
-  color: var(--green);
+  color: #dfe7e2;
   font-size: 18px;
 }
 
@@ -182,7 +190,7 @@ a {
   right: 20%;
   width: min(330px, 28vw);
   aspect-ratio: 1;
-  border: 1px solid rgba(25, 33, 29, 0.25);
+  border: 1px solid rgba(32, 32, 32, 0.25);
   border-radius: 50%;
 }
 
@@ -193,8 +201,8 @@ a {
   width: min(300px, 25vw);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: var(--orange);
-  box-shadow: 16px 16px 0 rgba(25, 33, 29, 0.12);
+  background: var(--ink);
+  box-shadow: 16px 16px 0 rgba(32, 32, 32, 0.12);
 }
 
 .art-label {
@@ -240,7 +248,7 @@ a {
   position: absolute;
   right: max(6.25vw, calc((100vw - 1440px) / 2));
   bottom: 27px;
-  color: #516039;
+  color: #dfe7e2;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -267,7 +275,7 @@ a {
 }
 
 .section-heading h2 span {
-  color: #748b39;
+  color: var(--green);
 }
 
 .result-count {
@@ -365,8 +373,8 @@ a {
 
 .search-box:focus-within,
 .sort-box:focus-within {
-  border-color: #849b42;
-  box-shadow: 0 0 0 2px rgba(132, 155, 66, 0.12);
+  border-color: var(--green);
+  box-shadow: 0 0 0 2px rgba(23, 77, 54, 0.12);
 }
 
 .search-box kbd {
@@ -467,7 +475,7 @@ a {
 
 .image-placeholder {
   z-index: 1;
-  color: #91a268;
+  color: var(--green);
   font-family: var(--font-display);
   font-size: 52px;
   font-weight: 600;
@@ -491,7 +499,7 @@ a {
   padding: 6px 8px;
   border-radius: 2px;
   background: rgba(255, 254, 250, 0.92);
-  color: #66764a;
+  color: var(--green);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.7px;
@@ -643,7 +651,7 @@ a {
 
 .footer-note span {
   margin-left: 5px;
-  color: #829744;
+  color: var(--green);
   font-size: 14px;
 }
 
@@ -658,8 +666,8 @@ a {
   gap: 10px;
   padding: 0 19px;
   border-radius: 999px;
-  background: #20bf5b;
-  box-shadow: 0 8px 22px rgba(20, 88, 44, 0.24);
+  background: var(--green);
+  box-shadow: 0 8px 22px rgba(23, 77, 54, 0.24);
   color: #fff;
   font-size: 13px;
   font-weight: 700;
@@ -668,11 +676,11 @@ a {
 
 .whatsapp-button:hover {
   transform: translateY(-2px);
-  background: #159e49;
+  background: var(--ink);
 }
 
 .whatsapp-button:focus-visible {
-  outline: 3px solid #19211d;
+  outline: 3px solid var(--ink);
   outline-offset: 3px;
 }
 

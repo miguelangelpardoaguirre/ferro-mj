@@ -107,6 +107,7 @@
             .toUpperCase(),
         );
         const category = escapeHtml(categoryNames[product.category] || "Varios");
+        const adjustedPrice = Math.round(product.price * 1.25);
 
         return `${sectionHeading}
           <article class="product-card">
@@ -121,7 +122,7 @@
               <div class="product-bottom">
                 <div>
                   <span class="price-label">Precio de referencia</span>
-                  <strong class="product-price">$${formatPrice.format(product.price)}<span class="price-currency">COP</span></strong>
+                  <strong class="product-price">$${formatPrice.format(adjustedPrice)}<span class="price-currency">COP</span></strong>
                 </div>
               </div>
             </div>
